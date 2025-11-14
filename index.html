@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagen Responsiva</title>
+    <style>
+        /* Estilos CSS para hacer la imagen responsiva */
+        img {
+            /* 1. Asegura que la imagen nunca exceda el ancho de su contenedor. */
+            max-width: 100%; 
+            /* 2. Mantiene la proporción de la imagen automáticamente. */
+            height: auto; 
+            /* 3. Permite que 'margin: 0 auto;' la centre horizontalmente 
+               dentro de un elemento con 'text-align: center;' (como el div).
+               (Nota: 'display: block;' es fundamental para que el margin funcione). */
+            display: block; 
+            /* 4. Centra la imagen horizontalmente. */
+            margin: 0 auto;
+        }
+
+        /* Estilo para centrar el contenedor, aunque 'margin: 0 auto' en la imagen
+           hace la mayor parte del trabajo de centrado. */
+        .contenedor-centrado {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor-centrado">
+        <img src="./35cd5d5093995748ada8920ae2684041.jpg" alt="Descripción de la imagen">
+    </div>
+
+</body>
+</html>
